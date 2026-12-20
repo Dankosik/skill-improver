@@ -1,0 +1,5 @@
+interface:
+  display_name: "Skill Improver"
+  short_description: "Research better approaches and propose skill revisions"
+policy:
+  allow_implicit_invocation: false
